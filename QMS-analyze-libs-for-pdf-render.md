@@ -5,6 +5,7 @@ Pluses:
 * exists studio for editing jrxml
 * support any data for filling
 * Good Documentation
+
 Minuses
 * not lightweight
 
