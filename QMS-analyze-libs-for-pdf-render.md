@@ -3,11 +3,8 @@
 Pluses:
 
 *format of output document into jrxml
-
 *exists studio for editing jrxml
-
 *support any data for filling
-
 *Good Documentation
 
 Minuses
