@@ -39,6 +39,7 @@ Used:
 ###clj-pdf
 
 Pluses
+
 Minuses
 * Created on clojure
 
@@ -56,6 +57,7 @@ Pluses
 * lightweight
 
 Minuses
+
 Used
 * BouncyCastle
 * Apache Santuarino
